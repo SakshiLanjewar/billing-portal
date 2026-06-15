@@ -24,9 +24,9 @@ The dashboard experience adapts based on the logged-in user's role:
 
 ## 🖼️ Screenshots
 
-| Landing Page | Sign In / Register |
-|---|---|
-| ![Landing Page](./screenshots/landing-page.png) | ![Login Page](./screenshots/login-page.png) |
+| Landing Page | Sign In | Register |
+|---|---|---|
+| ![Landing Page](./screenshots/landing-page.png) | ![Login Page](./screenshots/login-page.png) | ![Register Page](./screenshots/register-page.png) |
 
 | Dashboard (Admin/Manager) | Dashboard (User) |
 |---|---|
@@ -35,8 +35,6 @@ The dashboard experience adapts based on the logged-in user's role:
 | Invoices | Plans & Pricing | Manage Users |
 |---|---|---|
 | ![Invoices](./screenshots/invoices.png) | ![Plans](./screenshots/plans.png) | ![Manage Users](./screenshots/manage-users.png) |
-
-> 📁 Add your screenshots to a `screenshots/` folder in the project root using the exact filenames above (or update the paths in this file) so they render correctly on GitHub.
 
 ---
 
@@ -171,7 +169,7 @@ Make sure the following are installed before you begin:
 ### 1️⃣ Clone or Download the Project
 
 ```bash
-git clone https://github.com/your-username/billing-portal.git
+git clone https://github.com/SakshiLanjewar/billing-portal
 cd billing-portal
 ```
 
