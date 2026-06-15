@@ -8,6 +8,10 @@ A complete, production-ready **MERN stack** project featuring a modern role-base
 ![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
+<p align="center">
+  <img src="./screenshots/banner.png" alt="BillFlow Banner" width="100%" />
+</p>
+
 ---
 
 ## 📸 Overview
@@ -24,17 +28,37 @@ The dashboard experience adapts based on the logged-in user's role:
 
 ## 🖼️ Screenshots
 
-| Landing Page | Sign In | Register |
-|---|---|---|
-| ![Landing Page](./screenshots/landing-page.png) | ![Login Page](./screenshots/login-page.png) | ![Register Page](./screenshots/register-page.png) |
+### Landing Page
+<p align="center">
+  <img src="./screenshots/landing-page.png" width="800"/>
+</p>
 
-| Dashboard (Admin/Manager) | Dashboard (User) |
-|---|---|
-| ![Admin Dashboard](./screenshots/dashboard-admin.png) | ![User Dashboard](./screenshots/dashboard-user.png) |
+### Sign In & Register
+<p align="center">
+  <img src="./screenshots/login-page.png" width="48%"/>
+  <img src="./screenshots/register-page.png" width="48%"/>
+</p>
 
-| Invoices | Plans & Pricing | Manage Users |
-|---|---|---|
-| ![Invoices](./screenshots/invoices.png) | ![Plans](./screenshots/plans.png) | ![Manage Users](./screenshots/manage-users.png) |
+### Dashboard — Admin/Manager vs User
+<p align="center">
+  <img src="./screenshots/dashboard-admin.png" width="48%"/>
+  <img src="./screenshots/dashboard-user.png" width="48%"/>
+</p>
+
+### Invoices
+<p align="center">
+  <img src="./screenshots/invoices.png" width="800"/>
+</p>
+
+### Plans & Pricing
+<p align="center">
+  <img src="./screenshots/plans.png" width="800"/>
+</p>
+
+### Manage Users (Admin/Manager)
+<p align="center">
+  <img src="./screenshots/manage-users.png" width="800"/>
+</p>
 
 ---
 
@@ -169,7 +193,7 @@ Make sure the following are installed before you begin:
 ### 1️⃣ Clone or Download the Project
 
 ```bash
-git clone https://github.com/SakshiLanjewar/billing-portal
+git clone https://github.com/your-username/billing-portal.git
 cd billing-portal
 ```
 
@@ -432,6 +456,14 @@ db.dropDatabase()
 - [ ] ☁️ One-click deployment configs (Docker, Render, Vercel/Netlify + Railway)
 - [ ] 🧪 Unit & integration tests (Jest, React Testing Library, Supertest)
 - [ ] 🌐 Multi-language (i18n) support
+
+---
+
+## 🌐 Live Demo
+
+🚀 **Frontend:** Coming Soon
+
+⚡ **Backend API:** Coming Soon
 
 ---
 
