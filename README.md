@@ -172,6 +172,17 @@ billing-portal/
 │   ├── .gitignore
 │   └── package.json
 │
+├── screenshots/                      # Project screenshots for README
+│   ├── banner.png
+│   ├── dashboard-admin.png
+│   ├── dashboard-user.png
+│   ├── invoices.png
+│   ├── landing-page.png
+│   ├── login-page.png
+│   ├── manage-users.png
+│   ├── plans.png
+│   └── register-page.png
+│
 └── README.md
 ```
 
@@ -193,7 +204,7 @@ Make sure the following are installed before you begin:
 ### 1️⃣ Clone or Download the Project
 
 ```bash
-git clone https://github.com/your-username/billing-portal.git
+git clone https://github.com/SakshiLanjewar/billing-portal
 cd billing-portal
 ```
 
